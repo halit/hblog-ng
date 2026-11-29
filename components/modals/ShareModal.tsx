@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Twitter, Linkedin, Copy, CheckCircle, Share2 } from 'lucide-react';
+import { Linkedin, Copy, CheckCircle, Share2 } from 'lucide-react';
 import { useCopyToClipboard } from '@/hooks/useCopyToClipboard';
 import { Modal } from './Modal';
 
@@ -21,7 +21,7 @@ export const ShareModal: React.FC<ShareModalProps> = ({ isOpen, onClose, url, de
 
   const encodedUrl = encodeURIComponent(url);
 
-  const handleShare = async (platform: 'twitter' | 'linkedin' | 'native') => {
+  const handleShare = async (platform: 'linkedin' | 'native') => {
     if (platform === 'native' && hasNativeShare) {
       try {
         await navigator.share({ text: description, url });
@@ -33,7 +33,6 @@ export const ShareModal: React.FC<ShareModalProps> = ({ isOpen, onClose, url, de
     }
 
     const shareUrls: Record<string, string> = {
-      twitter: `https://twitter.com/intent/tweet?url=${encodedUrl}${description ? `&text=${encodeURIComponent(description)}` : ''}`,
       linkedin: `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`,
     };
 
@@ -51,13 +50,7 @@ export const ShareModal: React.FC<ShareModalProps> = ({ isOpen, onClose, url, de
           <span className="text-xs text-gray-500 font-mono uppercase mb-3 block">
             SOCIAL MEDIA:
           </span>
-          <div className="grid grid-cols-2 gap-2">
-            <button
-              onClick={() => handleShare('twitter')}
-              className="flex items-center justify-center gap-1 border border-gray-800 p-2 hover:bg-white/5 hover:border-white/20 transition-all text-xs text-gray-400 hover:text-white"
-            >
-              <Twitter size={12} /> X
-            </button>
+          <div className="grid grid-cols-1 gap-2">
             <button
               onClick={() => handleShare('linkedin')}
               className="flex items-center justify-center gap-1 border border-gray-800 p-2 hover:bg-white/5 hover:border-white/20 transition-all text-xs text-gray-400 hover:text-white"

@@ -30,7 +30,6 @@ function generateMetaFiles() {
   const humans = `/* TEAM */
 Developer: ${config.authorName}
 Contact: mailto:${config.authorEmail}
-Twitter: https://twitter.com/${config.twitterHandle}
 LinkedIn: https://www.linkedin.com/in/${config.linkedinHandle}
 GitHub: https://github.com/${config.githubHandle}
 

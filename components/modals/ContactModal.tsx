@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { Twitter, Linkedin, Github, Copy, CheckCircle } from 'lucide-react';
+import { Linkedin, Github, Copy, CheckCircle } from 'lucide-react';
 import { config } from '@/config/env';
 import { usePublicKey } from '@/hooks/usePublicKey';
 import { useCopyToClipboard } from '@/hooks/useCopyToClipboard';
@@ -80,17 +80,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) =
           <label className="text-[10px] font-mono text-gray-500 uppercase block mb-2">
             Social Channels
           </label>
-          <div className="grid grid-cols-3 gap-2">
-            {config.twitterHandle && (
-              <a
-                href={`https://twitter.com/${config.twitterHandle}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-center gap-1 border border-gray-800 p-2 hover:bg-white/5 hover:border-white/20 transition-all text-xs text-gray-400 hover:text-white"
-              >
-                <Twitter size={12} /> X
-              </a>
-            )}
+          <div className="grid grid-cols-2 gap-2">
             {config.linkedinHandle && (
               <a
                 href={`https://linkedin.com/in/${config.linkedinHandle}`}

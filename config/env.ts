@@ -25,7 +25,6 @@ export interface AppConfig {
   authorEmail: string;
 
   // Social links
-  twitterHandle: string;
   linkedinHandle: string;
   githubHandle: string;
 
@@ -62,7 +61,6 @@ const STATIC_ENV: Record<string, string | undefined> = {
   NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL,
   NEXT_PUBLIC_AUTHOR_NAME: process.env.NEXT_PUBLIC_AUTHOR_NAME,
   NEXT_PUBLIC_AUTHOR_EMAIL: process.env.NEXT_PUBLIC_AUTHOR_EMAIL,
-  NEXT_PUBLIC_TWITTER_HANDLE: process.env.NEXT_PUBLIC_TWITTER_HANDLE,
   NEXT_PUBLIC_LINKEDIN_HANDLE: process.env.NEXT_PUBLIC_LINKEDIN_HANDLE,
   NEXT_PUBLIC_GITHUB_HANDLE: process.env.NEXT_PUBLIC_GITHUB_HANDLE,
   NEXT_PUBLIC_PGP_PRIVATE_KEY: process.env.NEXT_PUBLIC_PGP_PRIVATE_KEY,
@@ -100,7 +98,6 @@ export const config: AppConfig = {
   siteUrl: pub('NEXT_PUBLIC_SITE_URL'),
   authorName: pub('NEXT_PUBLIC_AUTHOR_NAME'),
   authorEmail: pub('NEXT_PUBLIC_AUTHOR_EMAIL'),
-  twitterHandle: pub('NEXT_PUBLIC_TWITTER_HANDLE'),
   linkedinHandle: pub('NEXT_PUBLIC_LINKEDIN_HANDLE'),
   githubHandle: pub('NEXT_PUBLIC_GITHUB_HANDLE'),
 

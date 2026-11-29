@@ -3,7 +3,7 @@ import { Node, Parent } from 'unist';
 import path from 'path';
 import fs from 'fs';
 import { ensureDir } from './utils';
-import yaml from 'js-yaml';
+import * as yaml from 'js-yaml';
 
 export interface RemarkPluginOptions {
   vaultDir: string;
