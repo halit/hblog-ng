@@ -42,6 +42,12 @@
     "esbuild": "^0.28.1",
     "miniflare": {
       "ws": "^8.21.0"
+    },
+    "react-katex": {
+      "katex": "$katex"
+    },
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "6.1.6"
     }
   },
   "lint-staged": {
